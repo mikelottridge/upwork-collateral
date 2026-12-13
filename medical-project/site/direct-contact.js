@@ -1,0 +1,1 @@
+window.physicianDirectContact=Object.freeze({"url": "mailto:mikelottridge@productmanagementresources.pro?subject=Medical%20document%20review", "address": "mikelottridge@productmanagementresources.pro", "label": "Message me", "onPlatform": false});
